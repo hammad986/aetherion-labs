@@ -161,3 +161,7 @@ This application uses Next.js Static Export (`output: "export"` in `next.config.
 ## 📄 License & Ownership
 Copyright © 2026 Aetherion Labs. All rights reserved.
 Developed by Muhammed Hammad S [Portfolio](https://hammad986.me)
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
